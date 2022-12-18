@@ -1,0 +1,1 @@
+I enjoy playing video games a lot. god of war, FIFA, and Fortnite are my top 3 choices. My brother first introduced me to video games, and I soon began playing them. As a sports enthusiast who has never played American football, I enjoy exploring different sports. Stranger Things is my favorite Netflix program to watch since it has so much excitement and drama.
